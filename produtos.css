@@ -1,0 +1,154 @@
+h1{
+    margin:0px
+}
+
+header{
+    background-color: #bbb;
+    padding: 20px 0;
+}
+
+.caixa{
+    width: 940px;
+    margin: 0 auto;
+    position: relative; 
+}
+
+nav{
+    top: 126px;
+    position: absolute; 
+    right: 0; /*serve para deixar o conteudo na parte esquerda*/
+}
+
+nav li{
+    display: inline;
+    margin: 0 0 0 15px;
+}
+
+nav a{
+    text-transform: uppercase;
+    color: black;
+    font-weight: bold;
+    font-size: 22px;
+    text-decoration: none;
+}
+
+nav a:hover{
+    color: #c78c19;
+    text-decoration: underline;
+}
+
+.produto li{
+    transition: 0.3s;
+}
+
+.produto li:hover{
+    transform: translateY(10px);
+    border-color: red;
+    box-shadow: 0px 8px 10px 2px black;
+}
+
+.produto li:hover h2{
+    font-size: 34px;
+}
+
+.produto li:active{
+    border-color: green;
+}
+
+.produto{
+    width: 940px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.produto li{
+    display: inline-block;
+    text-align: center;
+    width: 30%;
+    vertical-align: top;
+    margin: 0 1.5%;
+    padding: 30px 20px;
+    box-sizing: border-box;
+    border: 2px solid black;
+    border-radius: 20px;
+}
+
+.produto h2{
+    font-size: 30px;
+    font-weight: bolder;
+}
+
+.produto-descricao{
+    font-size: 18px;
+}
+
+.produto-preco{
+    margin-top: 10px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+footer{
+    background: url(./img/bg.jpg);
+    text-align: center;
+    padding: 40px 0;
+}
+
+footer .copy{
+    color:white;
+    font-size: 13px;
+    margin: 20px 0;
+}
+
+@media screen and (max-width: 480px) {
+    .caixa{
+        width: auto;
+    }
+
+    h1{
+        text-align: center;
+    }
+
+    nav{
+        position: static;
+    }
+
+    .produto{
+        width: 100%;
+        position: 10px;
+        box-sizing: border-box;
+    }
+
+    .produto li{
+        display: block;
+        width: 85%;
+        margin: 10px;
+        box-sizing: border-box;
+    }
+}
+
+
+/* daqui pra baixo vai ser alterações de minha responsabilidade.
+.produto a{
+    display: inline-block;
+    border: black 3px solid;
+    border-radius: 10px;
+    margin: 0 12px;
+    padding: 7px;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    color: black;
+    
+}
+.produto a:hover {
+    transform: scale(1.04);
+    box-shadow: 0px 8px 20px rgb(76, 0, 255);
+}
+
+.caixa-lista a{
+    transition: all 0.3s ease;
+}
+
+.caixa-lista a:hover{
+    transform: translateY(-8px);
+}*/

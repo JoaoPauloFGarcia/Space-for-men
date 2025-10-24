@@ -1,0 +1,148 @@
+/*
+header
+*/
+
+h1{
+    margin:0px
+}
+
+header{
+    background-color: #bbb;
+    padding: 20px 0;
+}
+
+.caixa{
+    width: 940px;
+    margin: 0 auto;
+    position: relative; 
+}
+
+nav{
+    top: 126px;
+    position: absolute; 
+    right: 0; /*serve para deixar o conteudo na parte esquerda*/
+}
+
+nav li{
+    display: inline;
+    margin: 0 0 0 15px;
+}
+
+nav a{
+    text-transform: uppercase;
+    color: black;
+    font-weight: bold;
+    font-size: 22px;
+    text-decoration: none;
+}
+
+nav a:hover{
+    color: #c78c19;
+    text-decoration: underline;
+}
+
+
+/*main*/
+
+main{
+    width: 940px;
+    margin: 0 auto;
+}
+
+form{ 
+    margin: 40px 0;
+}
+
+form label, form legend{
+    display: block;
+    margin: 0 0 10px 0;
+    font-size: 20px;
+}
+
+.enviar{
+    width: 40%;
+    padding: 15px 0;
+    background-color: orange;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.enviar:hover{
+    background-color: darkorange;
+    transform: rotate(10deg) scale(1.1);
+}
+
+.input-padrao{
+    display: block;
+    margin: 0 0 20px 0;
+    padding: 10px 25px;
+    font-size: 20px;
+    width: 50%;
+}
+
+table{
+    margin: 20px 0 40px;
+}
+
+thead{
+    background-color: #555;
+    color: white;
+    font-weight: bold;
+}
+
+td, th{
+    border: solid 1px black;
+    padding: 8px 15px;
+}
+
+/*
+footer
+*/
+
+footer{
+    background: url(./img/bg.jpg);
+    text-align: center;
+    padding: 40px 0;
+}
+
+footer .copy{
+    color:white;
+    font-size: 13px;
+    margin: 20px 0;
+}
+
+@media screen and (max-width: 480px) {
+    .caixa{
+        width: auto;
+        padding: 0 10px 0 10px;
+    }
+
+    main{
+        width: auto;
+        padding: 0 0 0 30px;
+    }
+
+    h1{
+        text-align: center;
+    }
+
+    nav{
+        position: static;
+    }
+
+    .input-padrao{
+        width: 90%;
+        padding: 10px;
+    }
+
+    .enviar{
+        width: 80%;
+        padding: 10px;
+        font-size: 16px;
+    }
+}
